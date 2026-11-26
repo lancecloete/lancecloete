@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Lance Cloete 👋
 
-<!--
-**lancecloete/lancecloete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer interested in building useful applications and learning across the stack—from mobile and web development to data analysis and AI.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Kotlin, Java, Python, TypeScript, PHP, HTML/CSS
+- **Areas of interest:** Android development, web applications, data analytics, and applied AI
+- **Currently:** Exploring new ideas, improving my craft, and building practical software
+
+## A little about my work
+
+I enjoy turning ideas into approachable, user-focused applications. My experience spans Android app development, full-stack and web projects, and data-focused work such as exploratory analysis and machine-learning exercises.
+
+> Project descriptions here are intentionally high-level. Private repository names, source code, and other private contents are not included.
+
+## Get in touch
+
+- GitHub: [@lancecloete](https://github.com/lancecloete)
+
+Thanks for stopping by!
