@@ -16,6 +16,7 @@ I enjoy turning ideas into approachable, user-focused applications. My experienc
 
 ## Get in touch
 
+- Portfolio: https://lancecloete.github.io/lance-portfolio/
 - GitHub: [@lancecloete](https://github.com/lancecloete)
 
 Thanks for stopping by!
